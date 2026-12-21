@@ -1,5 +1,5 @@
 function toCase(text) {
-  if(text.lenght===0) return "";
+  if(text.length===0) return "-";
 	return text.toLowerCase()+"-"+text.toUpperCase();
 }
 
